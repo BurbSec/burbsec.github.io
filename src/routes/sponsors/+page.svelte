@@ -169,7 +169,8 @@
 					<ul class="dropdown-menu">
 						<li><a class="dropdown-item" href="https://www.meetup.com/burbsecvegas/" target="_blank" rel="noopener noreferrer">Las Vegas</a></li>
 						<li><a class="dropdown-item" href="https://www.meetup.com/burbsec-galway/" target="_blank" rel="noopener noreferrer">Galway</a></li>
-						<li><a class="dropdown-item" href="https://www.eventbrite.com/e/burbsec-mpls-networking-meetup-tickets-1749486103029?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer">Minneapolis</a></li>
+						<li><a class="dropdown-item" href="https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-1749486103029?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer">Minneapolis North</a></li>
+						<li><a class="dropdown-item" href="https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003778248682?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer">Minneapolis South</a></li>
 						<li><a class="dropdown-item" href="https://www.meetup.com/burbsec-mke/events/" target="_blank" rel="noopener noreferrer">Milwaukee</a></li>
 					</ul>
 				</div>
