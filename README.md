@@ -109,7 +109,6 @@ src/
     ├── southeast/           # Redirect to /southbend/ (former name)
     ├── minneapolis-north/   # Minneapolis North (Fridley) event page
     ├── minneapolis-south/   # Minneapolis South (Bloomington) event page
-    ├── minneapolis/         # Redirect to /minneapolis-north/ (former name)
     ├── lasvegas/            # Las Vegas event page
     ├── galway/              # Galway, Ireland event page
     ├── milwaukee/           # Milwaukee event page
