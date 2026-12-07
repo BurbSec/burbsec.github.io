@@ -9,7 +9,7 @@ This project uses a **data-driven architecture** where all event metadata lives 
 ### Event Categories
 
 - **Chicagoland** — Chicago (East), Chicago (Pilsen), Wheeling, Hickory Hills, Schaumburg, Crystal Lake, Naperville, South Bend
-- **Elsewhere** — Minneapolis, Las Vegas, Galway (Ireland), Milwaukee
+- **Elsewhere** — Minneapolis North (Fridley), Minneapolis South (Bloomington), Las Vegas, Galway (Ireland), Milwaukee
 - **Special Interest** — CigarSec
 
 ### Other Pages
@@ -107,7 +107,9 @@ src/
     ├── northwest/           # Crystal Lake event page
     ├── southbend/           # South Bend (Mishawaka) event page
     ├── southeast/           # Redirect to /southbend/ (former name)
-    ├── minneapolis/         # Minneapolis event page
+    ├── minneapolis-north/   # Minneapolis North (Fridley) event page
+    ├── minneapolis-south/   # Minneapolis South (Bloomington) event page
+    ├── minneapolis/         # Redirect to /minneapolis-north/ (former name)
     ├── lasvegas/            # Las Vegas event page
     ├── galway/              # Galway, Ireland event page
     ├── milwaukee/           # Milwaukee event page
@@ -126,7 +128,8 @@ static/
 │       ├── galway/
 │       ├── lasvegas/
 │       ├── mke/
-│       ├── mpls/
+│       ├── mpls-n/
+│       ├── mpls-s/
 │       ├── north/
 │       ├── northwest/
 │       ├── pilsen/
@@ -156,7 +159,8 @@ Each event location has an image gallery powered by `ImageGallery.svelte`. Galle
    | Crystal Lake (Northwest) | `static/images/irl/northwest/` |
    | Naperville (West) | `static/images/irl/west/` |
    | South Bend | `static/images/irl/southbend/` |
-   | Minneapolis | `static/images/irl/mpls/` |
+   | Minneapolis North (Fridley) | `static/images/irl/mpls-n/` |
+   | Minneapolis South (Bloomington) | `static/images/irl/mpls-s/` |
    | Las Vegas | `static/images/irl/lasvegas/` |
    | Galway, Ireland | `static/images/irl/galway/` |
    | Milwaukee | `static/images/irl/mke/` |

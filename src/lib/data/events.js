@@ -369,29 +369,73 @@ export const chicagolandEvents = [
 /** @type {BurbSecEvent[]} */
 export const elsewhereEvents = [
 	{
-		slug: 'minneapolis',
-		title: 'BurbSec|Minneapolis',
+		slug: 'minneapolis-south',
+		title: 'BurbSec|Minneapolis South',
+		subtitle: 'Meets Every First Thursday of the Month',
+		location: 'Bloomington, MN',
+		eventImage: '/images/mpls_shield.png',
+		gmapsLink: 'https://maps.app.goo.gl/hPeSuwLEfatfKVrr9',
+		blueskyHandle: null,
+		discordLink: 'https://tinyurl.com/burbchat',
+		meetupPage: 'https://www.meetup.com/burbsec/events/',
+		eventbriteLink:
+			'https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003778248682?aff=oddtdtcreator',
+		galleryFolder: 'mpls-s',
+		cardTitle: 'MPLS South (Bloomington, MN)',
+		cardSchedule: 'Every First Thursday',
+		category: 'elsewhere',
+		schedule: { week: 1, weekday: 4, time: '18:00', tz: 'America/Chicago' },
+		seo: {
+			title: 'BurbSec Minneapolis South | Information Security Meetup in Bloomington, MN',
+			description:
+				'BurbSec Minneapolis South: an informal infosec meetup every first Thursday at Nine Mile Brewing in Bloomington, MN. No dues, no presentations.',
+			keywords:
+				'bloomington mn cybersecurity meetup, bloomington infosec, nine mile brewing, minneapolis information security, minneapolis cybersecurity meetup, minneapolis infosec, minneapolis hacking meetup, minneapolis security professionals, minnesota cybersecurity, minnesota infosec, twin cities tech meetup, cybersecurity networking minneapolis, ethical hacking minneapolis, IT security minneapolis, minnesota security meetup',
+			image: `${SITE_URL}/images/mpls_shield.png`
+		},
+		structuredData: {
+			venueName: 'Nine Mile Brewing',
+			streetAddress: '9555 James Ave S Ste 290',
+			addressLocality: 'Bloomington',
+			addressRegion: 'MN',
+			postalCode: '55431',
+			addressCountry: 'US',
+			latitude: '44.8304',
+			longitude: '-93.2992'
+		},
+		sponsor: {
+			when: 'Every FIRST Thursday',
+			attendance: '25-40 active and prospective IT and Infosec professionals and enthusiasts',
+			crowd: null,
+			venueName: 'Nine Mile Brewing in Bloomington, MN',
+			avgSponsorship: '$300'
+		}
+	},
+	{
+		slug: 'minneapolis-north',
+		formerSlugs: ['minneapolis'],
+		title: 'BurbSec|Minneapolis North',
 		subtitle: 'Meets Every Third Thursday of the Month',
-		location: 'Minneapolis, MN',
+		location: 'Fridley, MN',
 		eventImage: '/images/mpls_shield.png',
 		gmapsLink: 'https://maps.app.goo.gl/MqP9s8EGQvQefiMu9',
 		blueskyHandle: null,
 		discordLink: 'https://tinyurl.com/burbchat',
 		meetupPage: 'https://www.meetup.com/burbsec/events/',
 		eventbriteLink:
-			'https://www.eventbrite.com/e/burbsec-mpls-networking-meetup-tickets-1749486103029?aff=oddtdtcreator',
-		galleryFolder: 'mpls',
-		cardTitle: 'MPLS (Fridley, MN)',
+			'https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-1749486103029?aff=oddtdtcreator',
+		galleryFolder: 'mpls-n',
+		cardTitle: 'MPLS North (Fridley, MN)',
 		cardSchedule: 'Every Third Thursday',
 		category: 'elsewhere',
 		schedule: { week: 3, weekday: 4, time: '18:00', tz: 'America/Chicago' },
 		seo: {
-			title: 'BurbSec Minneapolis | Information Security Meetup in Minnesota',
+			title: 'BurbSec Minneapolis North | Information Security Meetup in Fridley, MN',
 			description:
-				'BurbSec Minneapolis: an informal infosec meetup every third Thursday at Forgotten Star Brewing Co. in Fridley, MN. No dues, no presentations.',
+				'BurbSec Minneapolis North: an informal infosec meetup every third Thursday at Forgotten Star Brewing Co. in Fridley, MN. No dues, no presentations.',
 			keywords:
-				'minneapolis information security, minneapolis cybersecurity meetup, minneapolis infosec, minneapolis hacking meetup, minneapolis security professionals, minnesota cybersecurity, minnesota infosec, twin cities tech meetup, cybersecurity networking minneapolis, ethical hacking minneapolis, IT security minneapolis, minnesota security meetup',
-			image: null
+				'fridley mn cybersecurity meetup, fridley infosec, forgotten star brewing, minneapolis information security, minneapolis cybersecurity meetup, minneapolis infosec, minneapolis hacking meetup, minneapolis security professionals, minnesota cybersecurity, minnesota infosec, twin cities tech meetup, cybersecurity networking minneapolis, ethical hacking minneapolis, IT security minneapolis, minnesota security meetup',
+			image: `${SITE_URL}/images/mpls_shield.png`
 		},
 		structuredData: {
 			venueName: 'Forgotten Star Brewing Co.',
