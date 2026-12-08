@@ -16,7 +16,10 @@
 
 	<p>
 		Whether you're a seasoned CISO or just starting your career in cybersecurity, you'll find a welcoming
-		community ready to share knowledge and experiences! South of the river? Check out
+		community ready to share knowledge and experiences! 
+	</p>
+
+	<p> Also, happen to be South of the river? Check out
 		<a href="/minneapolis-south/">BurbSec Minneapolis South</a>, which meets on the first Thursday of the
 		month in Bloomington.
 	</p>
