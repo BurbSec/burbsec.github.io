@@ -18,7 +18,10 @@
 
 	<p>
 		Infosec networking with NO dues, NO presentations, NO sales! Geek out, make friends, and share
-		knowledge. All levels welcome! Up north? Check out
+		knowledge. All levels welcome! 
+	</p>
+
+	<p> Also, happen to be further north? Check out
 		<a href="/minneapolis-north/">BurbSec Minneapolis North</a>, which meets on the third Thursday of the
 		month in Fridley.
 	</p>
